@@ -1,0 +1,1 @@
+# Dampak_Penjajahan
