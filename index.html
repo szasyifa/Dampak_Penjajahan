@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPTEK dan Penjajahan</title>
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <nav>
+  <div class="nav-brand">🔬 IPTEK &amp; Penjajahan</div>
+  <ul class="nav-links">
+    <li><a href="#timeline">Sejarah</a></li>
+    <li><a href="#dampak">Dampak</a></li>
+    <li><a href="#glosarium">Glosarium</a></li>
+    <li><a href="#tim">Tim</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="badge">📚 Materi Edukasi Interaktif</div>
+    <h1>Warisan <em>Ilmu Pengetahuan</em><br>di Tengah Penjajahan</h1>
+    <p>Telusuri bagaimana 350 tahun penjajahan membentuk dan menghambat perkembangan IPTEK di Nusantara.</p>
+    <div class="hero-btns">
+      <a href="#dampak" class="btn btn-solid">Jelajahi Dampak</a>
+      <a href="#glosarium" class="btn btn-ghost">Lihat Glosarium</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <span class="stat-n">350+</span>
+        <span class="stat-l">Tahun Penjajahan</span>
+      </div>
+      <div>
+        <span class="stat-n">6</span>
+        <span class="stat-l">Bidang IPTEK</span>
+      </div>
+      <div>
+        <span class="stat-n">1602</span>
+        <span class="stat-l">Tahun VOC Berdiri</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEJARAH -->
+<section id="timeline">
+  <div class="container">
+    <p class="section-label">Linimasa</p>
+    <h2 class="section-title">Jejak IPTEK di Era Kolonial</h2>
+    <p class="section-sub">Peristiwa-peristiwa penting yang membentuk lanskap ilmu pengetahuan Indonesia.</p>
+    <ul class="tl-list">
+      <li class="tl-item">
+        <div class="tl-year">1619</div>
+        <span class="tl-tag tag-blue">Arsitektur & Teknik</span>
+        <div class="tl-title">Pembangunan Batavia oleh VOC</div>
+        <div class="tl-desc">VOC mendirikan Batavia dengan rekayasa hidraulik Belanda—kanal, bendungan, dan tembok kota. Penduduk lokal dipaksa bekerja, bukan dilatih sebagai tenaga teknik.</div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-year">1744</div>
+        <span class="tl-tag tag-teal">Botani & Pertanian</span>
+        <div class="tl-title">Pendirian Kebun Raya Bogor</div>
+        <div class="tl-desc">Belanda mendirikan lembaga botani Buitenzorg yang memperkenalkan metode ilmiah dalam klasifikasi tanaman tropis meski semata melayani kepentingan kolonial.</div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-year">1830</div>
+        <span class="tl-tag tag-purple">Pertanian Paksa</span>
+        <div class="tl-title">Cultuurstelsel — Sistem Tanam Paksa</div>
+        <div class="tl-desc">Petani wajib menyerahkan 1/5 lahan untuk tanaman ekspor. Gagal panen bahan pangan memicu kelaparan massal di Jawa dan menghambat inovasi pertanian lokal.</div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-year">1851</div>
+        <span class="tl-tag tag-blue">Pendidikan</span>
+        <div class="tl-title">Sekolah Dokter Jawa (STOVIA)</div>
+        <div class="tl-desc">Belanda mendirikan sekolah medis untuk pribumi dengan kurikulum terbatas. Justru dari STOVIA lahir tokoh-tokoh pergerakan nasional seperti dr. Sutomo.</div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-year">1867</div>
+        <span class="tl-tag tag-blue">Infrastruktur</span>
+        <div class="tl-title">Jaringan Rel Kereta Api Pertama</div>
+        <div class="tl-desc">Jalur kereta Semarang–Tanggung dibangun untuk mengangkut hasil bumi ke pelabuhan ekspor. Teknologi modern hadir, namun semata demi kepentingan kolonial.</div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-year">1901</div>
+        <span class="tl-tag tag-teal">Kebangkitan</span>
+        <div class="tl-title">Politik Etis — Peluang Pendidikan Baru</div>
+        <div class="tl-desc">Kebijakan etis membuka lebih banyak akses pendidikan bagi pribumi. Sekolah teknik bermunculan dan menjadi benih penting bagi intelektual Indonesia.</div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-year">1945</div>
+        <span class="tl-tag tag-purple">Kemerdekaan</span>
+        <div class="tl-title">Proklamasi & Warisan IPTEK</div>
+        <div class="tl-desc">Indonesia merdeka mewarisi infrastruktur kolonial sekaligus kesenjangan besar dalam penguasaan teknologi yang harus terus dikejar.</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- DAMPAK -->
+<section id="dampak">
+  <div class="container">
+    <p class="section-label">Analisis</p>
+    <h2 class="section-title">Dampak di 6 Bidang IPTEK</h2>
+    <p class="section-sub">Klik kartu untuk melihat dampak positif dan negatif secara lebih rinci.</p>
+    <div class="cards">
+      <div class="card" onclick="openModal('pertanian')">
+        <div class="card-icon">🌾</div>
+        <div class="card-title">Pertanian & Botani</div>
+        <div class="card-desc">Cultuurstelsel memperkenalkan tanaman ekspor baru, namun mengorbankan ketahanan pangan dan otonomi petani lokal.</div>
+        <span class="card-link">Baca selengkapnya →</span>
+      </div>
+      <div class="card" onclick="openModal('kedokteran')">
+        <div class="card-icon">⚕️</div>
+        <div class="card-title">Kedokteran & Kesehatan</div>
+        <div class="card-desc">STOVIA melahirkan dokter pribumi pertama, namun sistem kesehatan dirancang untuk melayani penjajah, bukan rakyat.</div>
+        <span class="card-link">Baca selengkapnya →</span>
+      </div>
+      <div class="card" onclick="openModal('infrastruktur')">
+        <div class="card-icon">🚂</div>
+        <div class="card-title">Infrastruktur & Teknik</div>
+        <div class="card-desc">Kereta api, kanal, dan jembatan dibangun untuk eksploitasi, tapi menjadi fondasi infrastruktur modern Indonesia.</div>
+        <span class="card-link">Baca selengkapnya →</span>
+      </div>
+      <div class="card" onclick="openModal('pendidikan')">
+        <div class="card-icon">🎓</div>
+        <div class="card-title">Pendidikan & Literasi</div>
+        <div class="card-desc">Sistem sekolah kolonial membuka akses terbatas bagi pribumi, menciptakan ketimpangan yang dirasakan hingga kini.</div>
+        <span class="card-link">Baca selengkapnya →</span>
+      </div>
+      <div class="card" onclick="openModal('pertambangan')">
+        <div class="card-icon">⛏️</div>
+        <div class="card-title">Pertambangan & Geologi</div>
+        <div class="card-desc">Eksplorasi mineral Belanda memperkenalkan ilmu geologi, namun seluruh keuntungan mengalir ke Eropa.</div>
+        <span class="card-link">Baca selengkapnya →</span>
+      </div>
+      <div class="card" onclick="openModal('komunikasi')">
+        <div class="card-icon">📡</div>
+        <div class="card-title">Komunikasi & Teknologi</div>
+        <div class="card-desc">Telegraf dan radio diperkenalkan untuk koordinasi militer, namun membuka era komunikasi modern bagi Indonesia.</div>
+        <span class="card-link">Baca selengkapnya →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GLOSARIUM -->
+<section id="glosarium">
+  <div class="container">
+    <p class="section-label">Referensi</p>
+    <h2 class="section-title">Glosarium</h2>
+    <p class="section-sub">Istilah-istilah penting seputar sejarah IPTEK di era kolonial.</p>
+    <input class="gloss-search" type="search" placeholder="Cari istilah..." oninput="filterGloss(this.value)">
+    <div class="gloss-grid" id="glossGrid"></div>
+  </div>
+</section>
+
+<!-- TIM -->
+<section id="tim">
+  <div class="container">
+    <p class="section-label">Pembuat</p>
+    <h2 class="section-title">Tim Kami</h2><br>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="avatar" style="background: linear-gradient(135deg, #1558C0, #4A80D4);">SZ</div>
+        <div class="team-name">Siti Zahra Asyifa</div>
+        <div class="team-role">Peneliti & Penulis Konten</div>
+      </div>
+      <div class="team-card">
+        <div class="avatar" style="background: linear-gradient(135deg, #5B2FBE, #8B6DD4);">AP</div>
+        <div class="team-name">Aira Putri Maulida</div>
+        <div class="team-role">Desainer & Ilustrator</div>
+      </div>
+      <div class="team-card">
+        <div class="avatar" style="background: linear-gradient(135deg, #0A9E87, #00c6a7);">FG</div>
+        <div class="team-name">Franda Green Aurora</div>
+        <div class="team-role">Pengembang & Kurator</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<h2 class="section-title2">Our Gallery</h2><br>
+<div class="gallery">
+  <div class="gallery-item">
+    <img src="foto/ft1.jpeg" alt="Foto 1"/>
+  </div>
+  <div class="gallery-item">
+    <img src="foto/ft3.jpeg" alt="Foto 2"/>
+  </div>
+  <div class="gallery-item">
+    <img src="foto/ft2.jpeg" alt="Foto 3"/>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <strong>IPTEK &amp; Penjajahan di Indonesia</strong><br>
+  Website Edukasi Interaktif · Dibuat sebagai media pembelajaran sejarah
+</footer>
+
+<!-- MODAL -->
+<div class="overlay" id="overlay" onclick="closeBg(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-icon" id="modalIcon"></div>
+    <div class="modal-title" id="modalTitle"></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
